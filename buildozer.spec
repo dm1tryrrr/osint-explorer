@@ -1,30 +1,53 @@
 
 [app]
 
+# Название приложения
 title = OSINT Explorer
+
+# Имя пакета
 package.name = osint_explorer
-package.domain = org.example
+package.domain = com.dm1tryrrr
 
+# Папка с исходным кодом
 source.dir = .
-source.include_exts = py,png,jpg,jpeg,kv,atlas
 
-version = 2.0
+# Типы файлов приложения
+source.include_exts = py,kv,png,jpg,jpeg,atlas,json,txt,xml
 
-orientation = portrait
-fullscreen = 0
+# Версия
+version = 1.0.0
 
+# Зависимости Python
 requirements = python3,kivy
 
-android.permissions = INTERNET
+# Ориентация экрана
+orientation = portrait
+
+# Полноэкранный режим
+fullscreen = 0
+
+# Android permissions
+android.permissions = INTERNET,ACCESS_NETWORK_STATE
+
+# Android SDK
+android.accept_sdk_license = True
 android.api = 35
 android.minapi = 23
-android.ndk_api = 23
-android.archs = arm64-v8a
 android.build_tools_version = 35.0.0
 
-p4a.bootstrap = sdl2
+# Архитектуры
+android.archs = arm64-v8a, armeabi-v7a
 
+# Android NDK
+android.ndk_api = 23
+
+# Сборка APK
+android.debug_artifact = apk
+
+# Настройки логирования
+log_level = 2
+
+# Конфигурация сборки
 [buildozer]
 
-log_level = 2
 warn_on_root = 1
